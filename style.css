@@ -1,0 +1,49 @@
+ .searchbar{
+            text-align:center;
+        }
+        .mainContainer{
+            display:grid;
+            grid-template-columns:repeat(5,1fr);
+            gap:10px;
+        }
+        .mainContainer > div{
+            /* border:1px solid black; */
+            height:300px;
+            width:250px;
+            border-radius: 5%;
+            text-align:center;
+        }
+        .mainContainer > div:hover{
+            background-color:aqua;
+            opacity:50%;
+        }
+
+        .mainContainer > div >img{
+            height:70%;
+            width: 100%;
+            border-radius: 5%;
+        }
+        .logs{
+            margin-right:20px;
+
+        }
+        .logo{
+            margin-left:50px;
+        }
+ nav{
+    position:sticky; 
+    top:0px;
+}
+.container{
+    display:flex;
+    justify-content: space-between;
+    background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+    align-items:center;
+    top:0px;
+    }
+
+    footer{
+        text-align:center;
+        /* position:fixed; */
+        bottom:20px;
+    }
