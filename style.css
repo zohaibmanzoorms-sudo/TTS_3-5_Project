@@ -15,7 +15,7 @@
         }
         .mainContainer > div:hover{
             background-color:aqua;
-            opacity:50%;
+            opacity:10%;
         }
 
         .mainContainer > div >img{
