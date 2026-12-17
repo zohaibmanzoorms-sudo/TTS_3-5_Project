@@ -15,18 +15,28 @@
         <br><br>
         <label>Password</label>
         <input placeholder="Enter Password" type="password">
-        <br>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="#">Forget Password?</a><br><br>
+        <br><br>
+        
         <button type="submit">Login</button>
+
+        <br>
+        <a href="forget-password.html">Forgotten Password?</a>
+        <br><br>
+        <a class="register" href="register.html">Register to Airbnb</a>
     </form>
 </div>
 
 <style>
-    button{
+    
+    .register, button{
         background-color:aqua;
         border-radius:10px;
+        padding:5px 10px;
+    }
+
+    .register{
+        border: 1px solid black;
+        text-decoration:none
     }
     input{
         border-radius: 20px;
@@ -36,7 +46,7 @@
         text-align: center;
     }
     body{
-        background-color:antiquewhite
+        background-color:aliceblue
     }
     form{
         padding-top:50px;
@@ -45,6 +55,7 @@
         margin-left:35%;
         margin-right:35%;
         border-radius:20px;
+        background: linear-gradient(90deg,rgba(87, 199, 133, 1) 0%, rgba(40, 163, 212, 1) 8%, rgba(94, 149, 136, 1) 64%, rgba(237, 221, 83, 1) 99%);
 
     }
 </style>
