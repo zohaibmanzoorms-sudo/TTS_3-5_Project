@@ -7,7 +7,7 @@
 </head>
 <body>
     <h1 style="text-align:center">Register to Airbnb</h1>
-<form action="index.html">
+<form>
     <label>First Name</label>
     <input placeholder="Enter First Name" required type="text">
     <br><br> 
@@ -33,7 +33,7 @@
     <label>Re-Enter Password</label>
     <input class="re-password" placeholder="Confirm Password" required type="password">
         <br><br><br><br>
-    <button type="submit" onclick="matchPassword()">Click to Register</button>
+    <button type="button" onclick="matchPassword()">Click to Register</button>
 </form>
 
 <style>
@@ -61,16 +61,18 @@
 </style>
 
 <script>
+    
     function matchPassword(){
-         if(document.querySelector(".re-password").value ==  document.querySelector(".password").value){
-        alert("Good, password matched!")
-        }else{
+         if(document.querySelector(".re-password").value ==  document.querySelector(".password").value)
+         {
+            alert("Good, password matched!");
+            window.location.href ="index.html"
+
+        }
+        else{
             alert("Wrong Password")
             window.location.href = "register.html"
-            
         }
-            
-        
     }
    
 </script>
